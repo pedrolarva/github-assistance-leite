@@ -1,0 +1,9 @@
+{
+  "repositories": [
+    "pedrolarva/copilot-master",
+    "pedrolarva/nova-ai",
+    "pedrolarva/git-summarizer-ts",
+    "pedrolarva/vtuber-ai"
+  ],
+  "description": "List of repositories that agents are allowed to work on. Add repositories in 'owner/repo' format."
+}
